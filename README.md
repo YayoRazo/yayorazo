@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/terminal.svg" alt="yayorazo terminal session: ASCII banner, whoami, skills, and fortune" width="720">
+  <img src="assets/terminal.svg" alt="yayorazo terminal session: ASCII banner, whoami, skills, and fortune">
 </p>
 
 <p align="center">
