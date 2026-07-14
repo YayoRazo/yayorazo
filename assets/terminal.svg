@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 620" width="980" height="620">
+  <title>yayorazo terminal session</title>
+  <desc>Animated terminal window showing the yayorazo ASCII banner, a whoami summary, a skills list, and a fortune quote.</desc>
+  <defs>
+    <style>
+      @keyframes blink { 0%, 50% { opacity: 1; } 51%, 100% { opacity: 0; } }
+      @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+      .cursor { animation: blink 1s step-end infinite; }
+      .l01 { animation: fadeIn 0.2s 0.10s both; }
+      .l02 { animation: fadeIn 0.2s 0.15s both; }
+      .l03 { animation: fadeIn 0.2s 0.20s both; }
+      .l04 { animation: fadeIn 0.2s 0.25s both; }
+      .l05 { animation: fadeIn 0.2s 0.30s both; }
+      .l06 { animation: fadeIn 0.2s 0.35s both; }
+      .l07 { animation: fadeIn 0.3s 0.55s both; }
+      .l08 { animation: fadeIn 0.3s 0.85s both; }
+      .l09 { animation: fadeIn 0.3s 1.00s both; }
+      .l10 { animation: fadeIn 0.3s 1.30s both; }
+      .l11 { animation: fadeIn 0.3s 1.60s both; }
+      .l12 { animation: fadeIn 0.3s 1.75s both; }
+      .l13 { animation: fadeIn 0.3s 1.90s both; }
+      .l14 { animation: fadeIn 0.3s 2.05s both; }
+      .l15 { animation: fadeIn 0.3s 2.20s both; }
+      .l16 { animation: fadeIn 0.3s 2.50s both; }
+      .l17 { animation: fadeIn 0.3s 2.80s both; }
+      .l18 { animation: fadeIn 0.3s 2.95s both; }
+      .l19 { animation: fadeIn 0.3s 3.10s both; }
+      .l20 { animation: fadeIn 0.3s 3.40s both; }
+    </style>
+  </defs>
+
+  <filter id="shadow" x="-5%" y="-5%" width="115%" height="115%">
+    <feDropShadow dx="0" dy="4" stdDeviation="12" flood-color="#000" flood-opacity="0.4"/>
+  </filter>
+
+  <!-- Terminal window -->
+  <rect x="20" y="20" width="940" height="580" rx="10" fill="#1a1b26" stroke="#414868" stroke-width="1.5" filter="url(#shadow)"/>
+
+  <!-- Title bar -->
+  <rect x="20" y="20" width="940" height="38" rx="10" fill="#1a1b26"/>
+  <rect x="20" y="48" width="940" height="10" fill="#1a1b26"/>
+
+  <!-- Traffic light buttons -->
+  <circle cx="44" cy="39" r="6" fill="#f7768e"/>
+  <circle cx="64" cy="39" r="6" fill="#e0af68"/>
+  <circle cx="84" cy="39" r="6" fill="#9ece6a"/>
+
+  <!-- Title -->
+  <text x="490" y="45" fill="#565f89" font-family="SF Mono, Menlo, Monaco, Consolas, monospace" font-size="13" text-anchor="middle">yayorazo@github - bash</text>
+
+  <!-- Terminal output lines -->
+  <g font-family="SF Mono, Menlo, Monaco, Consolas, monospace" font-size="14">
+
+    <!-- ASCII banner -->
+    <text xml:space="preserve" x="36" y="86" fill="#7dcfff" class="l01"> __   __                ____</text>
+    <text xml:space="preserve" x="36" y="104" fill="#7dcfff" class="l02"> \ \ / /_ _ _   _  ___ |  _ \ __ _ _______</text>
+    <text xml:space="preserve" x="36" y="122" fill="#7dcfff" class="l03">  \ V / _` | | | |/ _ \| |_) / _` |_  / _ \</text>
+    <text xml:space="preserve" x="36" y="140" fill="#7dcfff" class="l04">   | | (_| | |_| | (_) |  _ &lt; (_| |/ / (_) |</text>
+    <text xml:space="preserve" x="36" y="158" fill="#7dcfff" class="l05">   |_|\__,_|\__, |\___/|_| \_\__,_/___\___/</text>
+    <text xml:space="preserve" x="36" y="176" fill="#7dcfff" class="l06">            |___/</text>
+
+    <!-- $ whoami -->
+    <text x="36" y="212" class="l07"><tspan fill="#7dcfff">yayorazo</tspan><tspan fill="#565f89">@</tspan><tspan fill="#7dcfff">github</tspan><tspan fill="#565f89">:</tspan><tspan fill="#e0af68">~</tspan><tspan fill="#565f89">$ </tspan><tspan fill="#9ece6a">whoami</tspan></text>
+
+    <text x="36" y="248" fill="#a9b1d6" class="l08">Founder @ Razo Consulting Firm, building full-stack products:</text>
+    <text x="36" y="266" fill="#a9b1d6" class="l09">mobile, browser, desktop apps, and APIs.</text>
+
+    <!-- skills command -->
+    <text x="36" y="302" class="l10"><tspan fill="#7dcfff">yayorazo</tspan><tspan fill="#565f89">@</tspan><tspan fill="#7dcfff">github</tspan><tspan fill="#565f89">:</tspan><tspan fill="#e0af68">~</tspan><tspan fill="#565f89">$ </tspan><tspan fill="#9ece6a">skills --list</tspan></text>
+
+    <text x="36" y="338" fill="#a9b1d6" class="l11"><tspan fill="#bb9af7" font-weight="bold">Languages:</tspan><tspan x="150">TypeScript, JavaScript, PHP, Java, C, C++, C#, Objective-C, Rust, Go, Python, Kotlin, Swift</tspan></text>
+    <text x="36" y="356" fill="#a9b1d6" class="l12"><tspan fill="#bb9af7" font-weight="bold">Frontend:</tspan><tspan x="150">CSS, Vue, Nuxt, React, Next, Tailwind, Tauri</tspan></text>
+    <text x="36" y="374" fill="#a9b1d6" class="l13"><tspan fill="#bb9af7" font-weight="bold">Backend:</tspan><tspan x="150">Node.js, Fastify</tspan></text>
+    <text x="36" y="392" fill="#a9b1d6" class="l14"><tspan fill="#bb9af7" font-weight="bold">Database:</tspan><tspan x="150">PostgreSQL, MariaDB, SQL Server</tspan></text>
+    <text x="36" y="410" fill="#a9b1d6" class="l15"><tspan fill="#bb9af7" font-weight="bold">Infra:</tspan><tspan x="150">Docker, GitHub Actions</tspan></text>
+
+    <!-- fortune command -->
+    <text x="36" y="446" class="l16"><tspan fill="#7dcfff">yayorazo</tspan><tspan fill="#565f89">@</tspan><tspan fill="#7dcfff">github</tspan><tspan fill="#565f89">:</tspan><tspan fill="#e0af68">~</tspan><tspan fill="#565f89">$ </tspan><tspan fill="#9ece6a">fortune</tspan></text>
+
+    <text x="36" y="482" fill="#a9b1d6" class="l17"><tspan fill="#9ece6a">"</tspan>Any fool can write code that a computer can understand.</text>
+    <text x="36" y="500" fill="#a9b1d6" class="l18">Good programmers write code that humans can understand.<tspan fill="#9ece6a">"</tspan></text>
+    <text x="36" y="518" fill="#565f89" class="l19">- Martin Fowler</text>
+
+    <!-- Final prompt with blinking cursor -->
+    <text x="36" y="554" class="l20"><tspan fill="#7dcfff">yayorazo</tspan><tspan fill="#565f89">@</tspan><tspan fill="#7dcfff">github</tspan><tspan fill="#565f89">:</tspan><tspan fill="#e0af68">~</tspan><tspan fill="#565f89">$ </tspan><tspan class="cursor" fill="#a9b1d6">█</tspan></text>
+
+  </g>
+</svg>
